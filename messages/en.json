@@ -1,0 +1,645 @@
+{
+ "meta": {
+  "title": "Autism Hero | Small steps. Support for your day.",
+  "description": "Picture schedules, talking communication cards, activities and parent notes in one place."
+ },
+ "brand": {
+  "tagline": "Understand · Support · Grow"
+ },
+ "nav": {
+  "home": "Home",
+  "features": "Features",
+  "communication": "Communication board",
+  "schedules": "Schedules",
+  "activities": "Activities",
+  "articles": "Articles",
+  "contact": "Contact",
+  "signin": "Sign in",
+  "signup": "Get started",
+  "menu": "Menu",
+  "dashboard": "Parent dashboard",
+  "language": "العربية",
+  "languageLabel": "Switch language to Arabic",
+  "pricing": "Plans"
+ },
+ "footer": {
+  "about": "A platform for parents to plan the day with picture schedules, communication cards and activities. Not a replacement for professional advice.",
+  "product": "Product",
+  "company": "Company",
+  "legal": "Legal",
+  "privacy": "Privacy",
+  "terms": "Terms of use",
+  "about_link": "About",
+  "help": "Help",
+  "rights": "© 2026 Autism Hero. This is a design preview. Data and prices are examples."
+ },
+ "home": {
+  "badge": "Simple tools, at your pace",
+  "h1a": "Small steps.",
+  "h1b": "Support for your day.",
+  "lead": "Picture schedules, communication cards that speak the word, practical activities for home, and your observations in one place. Make space for a routine that works for your child.",
+  "cta1": "Explore the tools",
+  "cta2": "Try the communication board",
+  "photo": "Hero photo placeholder (put the image at public/brand/hero.jpg)",
+  "features": [
+   {
+    "t": "Picture schedules",
+    "d": "A clear routine, step by step, with a one-step-at-a-time child view.",
+    "k": "sky"
+   },
+   {
+    "t": "Talking communication cards",
+    "d": "Your child taps a card and hears the word in Arabic or English.",
+    "k": "yellow"
+   },
+   {
+    "t": "Observations together",
+    "d": "Record context and what helped, without scores or comparison.",
+    "k": "lav"
+   }
+  ],
+  "aacTitle": "Cards that talk",
+  "aacLead": "Tap the dog and it says \"dog\". Tap \"I want\" then \"water\" and it says the whole sentence. Recorded voice in Egyptian Arabic and English.",
+  "aacCta": "Open the communication board",
+  "howTitle": "How to start",
+  "steps": [
+   {
+    "t": "Pick a tool",
+    "d": "A schedule, communication cards or an activity."
+   },
+   {
+    "t": "Make it fit your child",
+    "d": "You choose the pictures, words and order."
+   },
+   {
+    "t": "Try it day by day",
+    "d": "One small step, then see what helps."
+   }
+  ],
+  "reassureTitle": "Every child has their own path",
+  "reassure": "A space for planning and noticing, without judgment or comparison. Use what helps your family and adapt the rest.",
+  "finalTitle": "Ready to start?",
+  "finalBody": "Open the parent dashboard and begin with a first schedule.",
+  "finalCta": "Parent dashboard"
+ },
+ "aac": {
+  "title": "Communication board",
+  "lead": "Tap any card to hear the word. Build a sentence from several cards, then tap \"Speak sentence\".",
+  "speakIn": "Speech language",
+  "strip": "Sentence",
+  "stripEmpty": "Tap cards to build a sentence",
+  "speakAll": "Speak sentence",
+  "undo": "Remove last",
+  "clear": "Clear all",
+  "large": "Larger cards",
+  "soundNote": "Audio: recorded Egyptian Arabic and English voices. If a file is missing the browser's own voice is used.",
+  "symbols": "Symbols are placeholder icons and can be swapped for a licensed picture-communication symbol set.",
+  "category": "Category"
+ },
+ "schedule": {
+  "title": "Daily picture schedule",
+  "lead": "Pick the steps in order, then open the child view. Saved on this device.",
+  "library": "Step library",
+  "mine": "My schedule",
+  "empty": "No steps yet. Pick from the library.",
+  "up": "Move up",
+  "down": "Move down",
+  "remove": "Remove",
+  "play": "Open child view",
+  "reset": "Start over",
+  "sample": "Sample morning"
+ },
+ "play": {
+  "title": "Child view",
+  "step": "Step {n} of {total}",
+  "done": "Done",
+  "hear": "Hear it",
+  "next": "Next",
+  "finished": "Well done, all steps finished",
+  "again": "Start again",
+  "exit": "Parent exit",
+  "none": "No schedule yet.",
+  "build": "Build a schedule"
+ },
+ "games": {
+  "title": "Listen and choose",
+  "lead": "Your child hears a word and picks the right card. No scores. A wrong pick just says \"try again\".",
+  "pick": "Choose a category",
+  "listen": "Hear the word",
+  "prompt": "Tap the matching card",
+  "right": "Well done",
+  "wrong": "Try again",
+  "round": "New word",
+  "explore": "Tap any card to hear its name"
+ },
+ "dash": {
+  "title": "Parent dashboard",
+  "lead": "Start with the tools that work now. The other screens are in the page map.",
+  "cards": [
+   {
+    "t": "Communication board",
+    "d": "Talking cards and sentence building.",
+    "h": "/app/communication"
+   },
+   {
+    "t": "Daily schedule",
+    "d": "Build a picture schedule and open the child view.",
+    "h": "/app/schedules"
+   },
+   {
+    "t": "Listen and choose",
+    "d": "Hear a word and pick the card.",
+    "h": "/app/activities"
+   },
+   {
+    "t": "Add observation",
+    "d": "Record what you noticed and what helped.",
+    "h": "/app/observations/new"
+   }
+  ],
+  "allPages": "All design pages"
+ },
+ "obs": {
+  "title": "Add observation",
+  "lead": "Observations are saved on this device only (demo).",
+  "date": "Date",
+  "context": "Context",
+  "noticed": "What you noticed",
+  "helped": "What helped",
+  "save": "Save",
+  "saved": "Saved on this device",
+  "recent": "Recent observations",
+  "none": "No observations yet."
+ },
+ "form": {
+  "name": "Name",
+  "email": "Email",
+  "password": "Password",
+  "message": "Your message",
+  "send": "Send",
+  "signin": "Sign in",
+  "signup": "Create account",
+  "demo": "This is a demo form. Nothing is sent or stored.",
+  "okContact": "Thank you. (Demo: the message was not sent)",
+  "okAuth": "Done. (Demo: no real accounts yet)",
+  "consent": "I agree to the privacy policy and terms",
+  "noAccount": "No account?",
+  "haveAccount": "Have an account?"
+ },
+ "generic": {
+  "sections": "Page sections",
+  "note": "This page is the structure from design pack V2: titles and sections are in place, content and detail follow once the copy is approved. Any prices, policies or data that appear later need review before launch.",
+  "design": "Design pack screen number",
+  "back": "Back to home",
+  "cat": {
+   "public": "Public page",
+   "auth": "Account",
+   "app": "Parent tools",
+   "child": "Child view",
+   "admin": "Admin",
+   "states": "Interface states"
+  }
+ },
+ "notFound": {
+  "title": "Page not found",
+  "body": "This link is not on the site."
+ },
+ "pages": {
+  "01": {
+   "title": "Home",
+   "sections": [
+    "Product promise",
+    "Core tools",
+    "How it works",
+    "FAQ",
+    "Create account"
+   ]
+  },
+  "02": {
+   "title": "Features",
+   "sections": [
+    "Visual schedules",
+    "Printables",
+    "Observations",
+    "Permission-based sharing"
+   ]
+  },
+  "03": {
+   "title": "Plans",
+   "sections": [
+    "Proposed plan comparison",
+    "Usage limits",
+    "Proposed cancellation",
+    "Billing FAQ"
+   ]
+  },
+  "04": {
+   "title": "About",
+   "sections": [
+    "Our purpose",
+    "Who it is for",
+    "Design principles",
+    "Scope and limits"
+   ]
+  },
+  "05": {
+   "title": "Articles",
+   "sections": [
+    "Search",
+    "Categories",
+    "Article cards",
+    "Suggested reading"
+   ]
+  },
+  "06": {
+   "title": "Article",
+   "sections": [
+    "Title and summary",
+    "Body",
+    "Review and sources",
+    "Related articles"
+   ]
+  },
+  "07": {
+   "title": "Contact",
+   "sections": [
+    "Request type",
+    "Contact details",
+    "Message form",
+    "Confirmation"
+   ]
+  },
+  "08": {
+   "title": "Privacy",
+   "sections": [
+    "Data summary",
+    "Purpose and use",
+    "Sharing",
+    "Retention and deletion",
+    "Account rights"
+   ]
+  },
+  "09": {
+   "title": "Terms",
+   "sections": [
+    "Service scope",
+    "Account",
+    "Subscriptions",
+    "Content responsibility",
+    "Limits"
+   ]
+  },
+  "10": {
+   "title": "Sign up",
+   "sections": [
+    "Name",
+    "Email",
+    "Password",
+    "Consent",
+    "Sign in link"
+   ]
+  },
+  "11": {
+   "title": "Sign in",
+   "sections": [
+    "Email",
+    "Password",
+    "Password recovery",
+    "Create account"
+   ]
+  },
+  "12": {
+   "title": "Verify email",
+   "sections": [
+    "Step explanation",
+    "Resend",
+    "Change email",
+    "Verified state"
+   ]
+  },
+  "13": {
+   "title": "Password recovery",
+   "sections": [
+    "Email",
+    "Send link",
+    "Sent state",
+    "Set new password"
+   ]
+  },
+  "14": {
+   "title": "Child setup",
+   "sections": [
+    "Nickname",
+    "Optional age range",
+    "Interests and preferences",
+    "First tool"
+   ]
+  },
+  "15": {
+   "title": "Parent dashboard",
+   "sections": [
+    "Child switcher",
+    "Today’s plan",
+    "Quick actions",
+    "Recent observations",
+    "Next step"
+   ]
+  },
+  "16": {
+   "title": "Child profile",
+   "sections": [
+    "Overview",
+    "Sensory preferences",
+    "Communication",
+    "Selected goals",
+    "Edit profile"
+   ]
+  },
+  "17": {
+   "title": "Schedules",
+   "sections": [
+    "Schedule list",
+    "Search",
+    "Duplicate",
+    "Create new",
+    "Empty state"
+   ]
+  },
+  "18": {
+   "title": "Visual schedule builder",
+   "sections": [
+    "Picture library",
+    "Order steps",
+    "Edit card",
+    "Preview",
+    "Save and export"
+   ]
+  },
+  "19": {
+   "title": "Child view",
+   "sections": [
+    "Current activity",
+    "Next activity",
+    "Done",
+    "Break",
+    "Parent exit"
+   ]
+  },
+  "20": {
+   "title": "Print preview",
+   "sections": [
+    "Paper size",
+    "Orientation",
+    "Word labels",
+    "Preview",
+    "Download PDF"
+   ]
+  },
+  "21": {
+   "title": "Activity library",
+   "sections": [
+    "Search",
+    "Skill area",
+    "Language",
+    "Display preferences",
+    "Activity cards"
+   ]
+  },
+  "22": {
+   "title": "Activity detail",
+   "sections": [
+    "Preview",
+    "Purpose",
+    "Materials",
+    "How to use",
+    "Save and print"
+   ]
+  },
+  "23": {
+   "title": "Templates",
+   "sections": [
+    "First then",
+    "Choice board",
+    "Feelings",
+    "Daily routine",
+    "Use template"
+   ]
+  },
+  "24": {
+   "title": "Template editor",
+   "sections": [
+    "Replace pictures",
+    "Labels",
+    "Grid size",
+    "Preview",
+    "Save copy"
+   ]
+  },
+  "25": {
+   "title": "Progress overview",
+   "sections": [
+    "Date range",
+    "Observation summary",
+    "Descriptive trends",
+    "Goals",
+    "Add observation"
+   ]
+  },
+  "26": {
+   "title": "Add observation",
+   "sections": [
+    "Date",
+    "Context",
+    "What you noticed",
+    "What helped",
+    "Optional attachment"
+   ]
+  },
+  "27": {
+   "title": "Goals and skills",
+   "sections": [
+    "Current goals",
+    "Small next step",
+    "Support level",
+    "Add goal",
+    "Archived goals"
+   ]
+  },
+  "28": {
+   "title": "Reports",
+   "sections": [
+    "Date range",
+    "Choose data",
+    "Report preview",
+    "Download",
+    "Privacy reminder"
+   ]
+  },
+  "29": {
+   "title": "Saved items",
+   "sections": [
+    "Saved activities",
+    "Templates",
+    "Print files",
+    "Search",
+    "Remove saved item"
+   ]
+  },
+  "30": {
+   "title": "Sharing and permissions",
+   "sections": [
+    "Team members",
+    "Invite",
+    "Per-child permissions",
+    "Access expiry",
+    "Revoke access"
+   ]
+  },
+  "31": {
+   "title": "Review invitation",
+   "sections": [
+    "Inviter",
+    "Child and data scope",
+    "Role",
+    "Accept or decline"
+   ]
+  },
+  "32": {
+   "title": "Notifications",
+   "sections": [
+    "Optional reminders",
+    "Invitations",
+    "Updates",
+    "Read state",
+    "Preferences"
+   ]
+  },
+  "33": {
+   "title": "Account settings",
+   "sections": [
+    "Account details",
+    "Language",
+    "Calm display",
+    "Reminders",
+    "Password"
+   ]
+  },
+  "34": {
+   "title": "Data controls",
+   "sections": [
+    "Export copy",
+    "Consent controls",
+    "Delete child profile",
+    "Delete account",
+    "Separate confirmation"
+   ]
+  },
+  "35": {
+   "title": "Subscription and billing",
+   "sections": [
+    "Current plan",
+    "Usage",
+    "Invoices",
+    "Change plan",
+    "Cancel flow"
+   ]
+  },
+  "36": {
+   "title": "Help centre",
+   "sections": [
+    "Search",
+    "Getting started",
+    "Print help",
+    "Contact support",
+    "FAQ"
+   ]
+  },
+  "37": {
+   "title": "Admin overview",
+   "sections": [
+    "Demo operations summary",
+    "Content review queue",
+    "Service alerts",
+    "Staff permissions"
+   ]
+  },
+  "38": {
+   "title": "Content management",
+   "sections": [
+    "Activities and templates",
+    "Drafts",
+    "Language review",
+    "Publish state",
+    "Revision log"
+   ]
+  },
+  "39": {
+   "title": "Accounts and support",
+   "sections": [
+    "Support requests",
+    "Limited search",
+    "Request status",
+    "Internal notes",
+    "Access permissions"
+   ]
+  },
+  "40": {
+   "title": "Interface states",
+   "sections": [
+    "Empty",
+    "Loading",
+    "Error",
+    "No results",
+    "Access denied",
+    "Delete confirmation"
+   ]
+  }
+ },
+ "pwa": {
+  "install": "Install app",
+  "offlineBar": "You are offline. The app is running from the copy saved on your device.",
+  "title": "Install the app",
+  "lead": "Autism Hero installs on your phone or computer like any app and works without internet after the first visit, including the card sounds.",
+  "ready": "Ready to work offline",
+  "notReady": "Still saving the offline copy (open the site while online)",
+  "installed": "Installed and running as an app",
+  "canInstall": "Your device is ready to install. Tap the button.",
+  "useSteps": "Follow the steps for your device below.",
+  "groups": [
+   {
+    "t": "Android (Chrome)",
+    "steps": [
+     "Open the site in Chrome.",
+     "Tap the Install app button here, or the menu ⋮ then Install app (or Add to Home screen).",
+     "The Autism Hero icon appears on your home screen."
+    ]
+   },
+   {
+    "t": "iPhone (Safari)",
+    "steps": [
+     "Open the site in Safari (not Chrome).",
+     "Tap the Share button ⬆ in the toolbar.",
+     "Choose Add to Home Screen, then Add."
+    ]
+   },
+   {
+    "t": "Computer (Chrome or Edge)",
+    "steps": [
+     "Open the site.",
+     "Click the install icon at the end of the address bar, or the Install app button here.",
+     "Choose Install. The app opens in its own window."
+    ]
+   }
+  ],
+  "offlineTitle": "How it works offline",
+  "offlineBody": "Open the app once while online and leave it a few seconds until it says Ready to work offline. After that the communication board, schedules, child view and activities open and speak without internet. Notes and schedules are saved on the device.",
+  "httpsTitle": "Important:",
+  "httpsBody": "Install and offline need the site on HTTPS, or on localhost when you test on the same device. Opened on a phone through an address like http://192.168... it will not install or work offline.",
+  "offlinePageTitle": "You are offline",
+  "offlinePageBody": "This page was not saved on your device yet. The main tools still work without internet.",
+  "toBoard": "Communication board",
+  "toSchedules": "Schedules",
+  "toHome": "Home",
+  "footerLink": "Install the app"
+ }
+}

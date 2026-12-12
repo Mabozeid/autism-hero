@@ -1,0 +1,820 @@
+[
+ {
+  "id": "01",
+  "ar": "الرئيسية",
+  "en": "Home",
+  "route": "/",
+  "cat": "public",
+  "sec_ar": [
+   "رسالة المنصة",
+   "الأدوات الأساسية",
+   "طريقة الاستخدام",
+   "أسئلة شائعة",
+   "دعوة لإنشاء حساب"
+  ],
+  "sec_en": [
+   "Product promise",
+   "Core tools",
+   "How it works",
+   "FAQ",
+   "Create account"
+  ]
+ },
+ {
+  "id": "02",
+  "ar": "الأدوات والمميزات",
+  "en": "Features",
+  "route": "/features",
+  "cat": "public",
+  "sec_ar": [
+   "الجداول المصورة",
+   "أنشطة للطباعة",
+   "تسجيل الملاحظات",
+   "مشاركة بصلاحيات"
+  ],
+  "sec_en": [
+   "Visual schedules",
+   "Printables",
+   "Observations",
+   "Permission-based sharing"
+  ]
+ },
+ {
+  "id": "03",
+  "ar": "الباقات",
+  "en": "Plans",
+  "route": "/pricing",
+  "cat": "public",
+  "sec_ar": [
+   "مقارنة الباقات المقترحة",
+   "حدود الاستخدام",
+   "سياسة الإلغاء المقترحة",
+   "أسئلة الاشتراك"
+  ],
+  "sec_en": [
+   "Proposed plan comparison",
+   "Usage limits",
+   "Proposed cancellation",
+   "Billing FAQ"
+  ]
+ },
+ {
+  "id": "04",
+  "ar": "عن المنصة",
+  "en": "About",
+  "route": "/about",
+  "cat": "public",
+  "sec_ar": [
+   "الفكرة",
+   "لمن صُممت",
+   "مبادئ التصميم",
+   "حدود دور المنصة"
+  ],
+  "sec_en": [
+   "Our purpose",
+   "Who it is for",
+   "Design principles",
+   "Scope and limits"
+  ]
+ },
+ {
+  "id": "05",
+  "ar": "مكتبة المقالات",
+  "en": "Articles",
+  "route": "/articles",
+  "cat": "public",
+  "sec_ar": [
+   "بحث",
+   "تصنيفات",
+   "بطاقات المقالات",
+   "محتوى مقترح"
+  ],
+  "sec_en": [
+   "Search",
+   "Categories",
+   "Article cards",
+   "Suggested reading"
+  ]
+ },
+ {
+  "id": "06",
+  "ar": "صفحة مقال",
+  "en": "Article",
+  "route": "/articles/:slug",
+  "cat": "public",
+  "sec_ar": [
+   "عنوان وملخص",
+   "محتوى",
+   "مراجعة ومصادر",
+   "مقالات مرتبطة"
+  ],
+  "sec_en": [
+   "Title and summary",
+   "Body",
+   "Review and sources",
+   "Related articles"
+  ]
+ },
+ {
+  "id": "07",
+  "ar": "تواصل معنا",
+  "en": "Contact",
+  "route": "/contact",
+  "cat": "public",
+  "sec_ar": [
+   "نوع الطلب",
+   "بيانات التواصل",
+   "نموذج الرسالة",
+   "تأكيد الإرسال"
+  ],
+  "sec_en": [
+   "Request type",
+   "Contact details",
+   "Message form",
+   "Confirmation"
+  ]
+ },
+ {
+  "id": "08",
+  "ar": "الخصوصية",
+  "en": "Privacy",
+  "route": "/privacy",
+  "cat": "public",
+  "sec_ar": [
+   "ملخص البيانات",
+   "الغرض والاستخدام",
+   "المشاركة",
+   "الاحتفاظ والحذف",
+   "حقوق الحساب"
+  ],
+  "sec_en": [
+   "Data summary",
+   "Purpose and use",
+   "Sharing",
+   "Retention and deletion",
+   "Account rights"
+  ]
+ },
+ {
+  "id": "09",
+  "ar": "شروط الاستخدام",
+  "en": "Terms",
+  "route": "/terms",
+  "cat": "public",
+  "sec_ar": [
+   "نطاق الخدمة",
+   "الحساب",
+   "الاشتراكات",
+   "مسؤولية المحتوى",
+   "حدود الاستخدام"
+  ],
+  "sec_en": [
+   "Service scope",
+   "Account",
+   "Subscriptions",
+   "Content responsibility",
+   "Limits"
+  ]
+ },
+ {
+  "id": "10",
+  "ar": "إنشاء حساب",
+  "en": "Sign up",
+  "route": "/signup",
+  "cat": "auth",
+  "sec_ar": [
+   "الاسم",
+   "البريد",
+   "كلمة المرور",
+   "الموافقة",
+   "رابط الدخول"
+  ],
+  "sec_en": [
+   "Name",
+   "Email",
+   "Password",
+   "Consent",
+   "Sign in link"
+  ]
+ },
+ {
+  "id": "11",
+  "ar": "تسجيل الدخول",
+  "en": "Sign in",
+  "route": "/login",
+  "cat": "auth",
+  "sec_ar": [
+   "البريد",
+   "كلمة المرور",
+   "استعادة كلمة المرور",
+   "إنشاء حساب"
+  ],
+  "sec_en": [
+   "Email",
+   "Password",
+   "Password recovery",
+   "Create account"
+  ]
+ },
+ {
+  "id": "12",
+  "ar": "تأكيد البريد",
+  "en": "Verify email",
+  "route": "/verify-email",
+  "cat": "auth",
+  "sec_ar": [
+   "توضيح الخطوة",
+   "إعادة إرسال",
+   "تعديل البريد",
+   "حالة التأكيد"
+  ],
+  "sec_en": [
+   "Step explanation",
+   "Resend",
+   "Change email",
+   "Verified state"
+  ]
+ },
+ {
+  "id": "13",
+  "ar": "استعادة كلمة المرور",
+  "en": "Password recovery",
+  "route": "/forgot-password",
+  "cat": "auth",
+  "sec_ar": [
+   "البريد",
+   "إرسال رابط",
+   "حالة تم الإرسال",
+   "تعيين كلمة مرور جديدة"
+  ],
+  "sec_en": [
+   "Email",
+   "Send link",
+   "Sent state",
+   "Set new password"
+  ]
+ },
+ {
+  "id": "14",
+  "ar": "ابدأ مع طفلك",
+  "en": "Child setup",
+  "route": "/onboarding",
+  "cat": "app",
+  "sec_ar": [
+   "اسم مستعار",
+   "فئة عمرية اختيارية",
+   "اهتمامات وتفضيلات",
+   "اختيار أول أداة"
+  ],
+  "sec_en": [
+   "Nickname",
+   "Optional age range",
+   "Interests and preferences",
+   "First tool"
+  ]
+ },
+ {
+  "id": "15",
+  "ar": "لوحة الأهل",
+  "en": "Parent dashboard",
+  "route": "/app",
+  "cat": "app",
+  "sec_ar": [
+   "اختيار الطفل",
+   "خطة اليوم",
+   "اختصارات",
+   "آخر الملاحظات",
+   "الخطوة التالية"
+  ],
+  "sec_en": [
+   "Child switcher",
+   "Today’s plan",
+   "Quick actions",
+   "Recent observations",
+   "Next step"
+  ]
+ },
+ {
+  "id": "16",
+  "ar": "ملف الطفل",
+  "en": "Child profile",
+  "route": "/app/children/:id",
+  "cat": "app",
+  "sec_ar": [
+   "نبذة",
+   "تفضيلات حسية",
+   "طرق التواصل",
+   "أهداف مختارة",
+   "تعديل الملف"
+  ],
+  "sec_en": [
+   "Overview",
+   "Sensory preferences",
+   "Communication",
+   "Selected goals",
+   "Edit profile"
+  ]
+ },
+ {
+  "id": "17",
+  "ar": "الجداول اليومية",
+  "en": "Schedules",
+  "route": "/app/schedules",
+  "cat": "app",
+  "sec_ar": [
+   "قائمة الجداول",
+   "بحث",
+   "نسخ جدول",
+   "إنشاء جديد",
+   "حالة فارغة"
+  ],
+  "sec_en": [
+   "Schedule list",
+   "Search",
+   "Duplicate",
+   "Create new",
+   "Empty state"
+  ]
+ },
+ {
+  "id": "18",
+  "ar": "محرر الجدول المصور",
+  "en": "Visual schedule builder",
+  "route": "/app/schedules/:id/edit",
+  "cat": "app",
+  "sec_ar": [
+   "مكتبة الصور",
+   "ترتيب الخطوات",
+   "تعديل البطاقة",
+   "معاينة",
+   "حفظ وتصدير"
+  ],
+  "sec_en": [
+   "Picture library",
+   "Order steps",
+   "Edit card",
+   "Preview",
+   "Save and export"
+  ]
+ },
+ {
+  "id": "19",
+  "ar": "عرض الطفل",
+  "en": "Child view",
+  "route": "/app/schedules/:id/play",
+  "cat": "child",
+  "sec_ar": [
+   "النشاط الحالي",
+   "التالي",
+   "تم",
+   "استراحة",
+   "الخروج لولي الأمر"
+  ],
+  "sec_en": [
+   "Current activity",
+   "Next activity",
+   "Done",
+   "Break",
+   "Parent exit"
+  ]
+ },
+ {
+  "id": "20",
+  "ar": "معاينة الطباعة",
+  "en": "Print preview",
+  "route": "/app/print/:id",
+  "cat": "app",
+  "sec_ar": [
+   "حجم الورق",
+   "اتجاه الصفحة",
+   "إظهار الكلمات",
+   "معاينة",
+   "تنزيل PDF"
+  ],
+  "sec_en": [
+   "Paper size",
+   "Orientation",
+   "Word labels",
+   "Preview",
+   "Download PDF"
+  ]
+ },
+ {
+  "id": "21",
+  "ar": "مكتبة الأنشطة",
+  "en": "Activity library",
+  "route": "/app/activities",
+  "cat": "app",
+  "sec_ar": [
+   "بحث",
+   "مجال المهارة",
+   "لغة",
+   "تفضيلات العرض",
+   "بطاقات الأنشطة"
+  ],
+  "sec_en": [
+   "Search",
+   "Skill area",
+   "Language",
+   "Display preferences",
+   "Activity cards"
+  ]
+ },
+ {
+  "id": "22",
+  "ar": "تفاصيل النشاط",
+  "en": "Activity detail",
+  "route": "/app/activities/:id",
+  "cat": "app",
+  "sec_ar": [
+   "معاينة",
+   "الهدف",
+   "الأدوات",
+   "خطوات الاستخدام",
+   "حفظ وطباعة"
+  ],
+  "sec_en": [
+   "Preview",
+   "Purpose",
+   "Materials",
+   "How to use",
+   "Save and print"
+  ]
+ },
+ {
+  "id": "23",
+  "ar": "القوالب الجاهزة",
+  "en": "Templates",
+  "route": "/app/templates",
+  "cat": "app",
+  "sec_ar": [
+   "الأول ثم",
+   "لوحة اختيار",
+   "مشاعر",
+   "روتين يومي",
+   "استخدام قالب"
+  ],
+  "sec_en": [
+   "First then",
+   "Choice board",
+   "Feelings",
+   "Daily routine",
+   "Use template"
+  ]
+ },
+ {
+  "id": "24",
+  "ar": "تخصيص قالب",
+  "en": "Template editor",
+  "route": "/app/templates/:id/edit",
+  "cat": "app",
+  "sec_ar": [
+   "تغيير الصور",
+   "الكلمات",
+   "عدد الخانات",
+   "معاينة",
+   "حفظ نسخة"
+  ],
+  "sec_en": [
+   "Replace pictures",
+   "Labels",
+   "Grid size",
+   "Preview",
+   "Save copy"
+  ]
+ },
+ {
+  "id": "25",
+  "ar": "متابعة التقدم",
+  "en": "Progress overview",
+  "route": "/app/progress",
+  "cat": "app",
+  "sec_ar": [
+   "فترة العرض",
+   "ملخص الملاحظات",
+   "مؤشرات وصفية",
+   "أهداف",
+   "إضافة ملاحظة"
+  ],
+  "sec_en": [
+   "Date range",
+   "Observation summary",
+   "Descriptive trends",
+   "Goals",
+   "Add observation"
+  ]
+ },
+ {
+  "id": "26",
+  "ar": "تسجيل ملاحظة",
+  "en": "Add observation",
+  "route": "/app/observations/new",
+  "cat": "app",
+  "sec_ar": [
+   "التاريخ",
+   "السياق",
+   "ما لاحظته",
+   "ما ساعد",
+   "مرفق اختياري"
+  ],
+  "sec_en": [
+   "Date",
+   "Context",
+   "What you noticed",
+   "What helped",
+   "Optional attachment"
+  ]
+ },
+ {
+  "id": "27",
+  "ar": "الأهداف والمهارات",
+  "en": "Goals and skills",
+  "route": "/app/goals",
+  "cat": "app",
+  "sec_ar": [
+   "الأهداف الحالية",
+   "خطوة صغيرة",
+   "مستوى الدعم",
+   "إضافة هدف",
+   "الأهداف المؤرشفة"
+  ],
+  "sec_en": [
+   "Current goals",
+   "Small next step",
+   "Support level",
+   "Add goal",
+   "Archived goals"
+  ]
+ },
+ {
+  "id": "28",
+  "ar": "التقارير",
+  "en": "Reports",
+  "route": "/app/reports",
+  "cat": "app",
+  "sec_ar": [
+   "الفترة",
+   "اختيار البيانات",
+   "معاينة التقرير",
+   "تنزيل",
+   "تذكير الخصوصية"
+  ],
+  "sec_en": [
+   "Date range",
+   "Choose data",
+   "Report preview",
+   "Download",
+   "Privacy reminder"
+  ]
+ },
+ {
+  "id": "29",
+  "ar": "المحفوظات",
+  "en": "Saved items",
+  "route": "/app/saved",
+  "cat": "app",
+  "sec_ar": [
+   "أنشطة محفوظة",
+   "قوالب",
+   "ملفات مطبوعة",
+   "بحث",
+   "إزالة من المحفوظات"
+  ],
+  "sec_en": [
+   "Saved activities",
+   "Templates",
+   "Print files",
+   "Search",
+   "Remove saved item"
+  ]
+ },
+ {
+  "id": "30",
+  "ar": "المشاركة والصلاحيات",
+  "en": "Sharing and permissions",
+  "route": "/app/sharing",
+  "cat": "app",
+  "sec_ar": [
+   "أعضاء الفريق",
+   "دعوة شخص",
+   "صلاحيات كل طفل",
+   "مدة الوصول",
+   "إلغاء الوصول"
+  ],
+  "sec_en": [
+   "Team members",
+   "Invite",
+   "Per-child permissions",
+   "Access expiry",
+   "Revoke access"
+  ]
+ },
+ {
+  "id": "31",
+  "ar": "مراجعة دعوة",
+  "en": "Review invitation",
+  "route": "/invite/:token",
+  "cat": "auth",
+  "sec_ar": [
+   "من دعاك",
+   "الطفل والبيانات المتاحة",
+   "الدور",
+   "قبول أو رفض"
+  ],
+  "sec_en": [
+   "Inviter",
+   "Child and data scope",
+   "Role",
+   "Accept or decline"
+  ]
+ },
+ {
+  "id": "32",
+  "ar": "الإشعارات",
+  "en": "Notifications",
+  "route": "/app/notifications",
+  "cat": "app",
+  "sec_ar": [
+   "تذكيرات اختيارية",
+   "دعوات",
+   "تحديثات",
+   "مقروء وغير مقروء",
+   "الإعدادات"
+  ],
+  "sec_en": [
+   "Optional reminders",
+   "Invitations",
+   "Updates",
+   "Read state",
+   "Preferences"
+  ]
+ },
+ {
+  "id": "33",
+  "ar": "الحساب والتفضيلات",
+  "en": "Account settings",
+  "route": "/app/settings",
+  "cat": "app",
+  "sec_ar": [
+   "بيانات الحساب",
+   "اللغة",
+   "العرض الهادئ",
+   "التنبيهات",
+   "كلمة المرور"
+  ],
+  "sec_en": [
+   "Account details",
+   "Language",
+   "Calm display",
+   "Reminders",
+   "Password"
+  ]
+ },
+ {
+  "id": "34",
+  "ar": "إدارة البيانات",
+  "en": "Data controls",
+  "route": "/app/settings/data",
+  "cat": "app",
+  "sec_ar": [
+   "تنزيل نسخة",
+   "إدارة الموافقات",
+   "حذف ملف طفل",
+   "حذف الحساب",
+   "تأكيد منفصل"
+  ],
+  "sec_en": [
+   "Export copy",
+   "Consent controls",
+   "Delete child profile",
+   "Delete account",
+   "Separate confirmation"
+  ]
+ },
+ {
+  "id": "35",
+  "ar": "الاشتراك والفواتير",
+  "en": "Subscription and billing",
+  "route": "/app/billing",
+  "cat": "app",
+  "sec_ar": [
+   "الباقة الحالية",
+   "الاستخدام",
+   "الفواتير",
+   "تغيير الباقة",
+   "طلب الإلغاء"
+  ],
+  "sec_en": [
+   "Current plan",
+   "Usage",
+   "Invoices",
+   "Change plan",
+   "Cancel flow"
+  ]
+ },
+ {
+  "id": "36",
+  "ar": "مركز المساعدة",
+  "en": "Help centre",
+  "route": "/app/help",
+  "cat": "app",
+  "sec_ar": [
+   "بحث",
+   "أدلة البداية",
+   "مشاكل الطباعة",
+   "التواصل مع الدعم",
+   "أسئلة شائعة"
+  ],
+  "sec_en": [
+   "Search",
+   "Getting started",
+   "Print help",
+   "Contact support",
+   "FAQ"
+  ]
+ },
+ {
+  "id": "37",
+  "ar": "إدارة المنصة",
+  "en": "Admin overview",
+  "route": "/admin",
+  "cat": "admin",
+  "sec_ar": [
+   "ملخص تشغيلي تجريبي",
+   "قائمة مراجعات المحتوى",
+   "تنبيهات الخدمة",
+   "صلاحيات الفريق"
+  ],
+  "sec_en": [
+   "Demo operations summary",
+   "Content review queue",
+   "Service alerts",
+   "Staff permissions"
+  ]
+ },
+ {
+  "id": "38",
+  "ar": "إدارة المحتوى",
+  "en": "Content management",
+  "route": "/admin/content",
+  "cat": "admin",
+  "sec_ar": [
+   "الأنشطة والقوالب",
+   "مسودات",
+   "مراجعة اللغة",
+   "حالة النشر",
+   "سجل التعديلات"
+  ],
+  "sec_en": [
+   "Activities and templates",
+   "Drafts",
+   "Language review",
+   "Publish state",
+   "Revision log"
+  ]
+ },
+ {
+  "id": "39",
+  "ar": "الحسابات والدعم",
+  "en": "Accounts and support",
+  "route": "/admin/support",
+  "cat": "admin",
+  "sec_ar": [
+   "طلبات الدعم",
+   "بحث محدود",
+   "حالة الطلب",
+   "ملاحظات داخلية",
+   "صلاحيات الوصول"
+  ],
+  "sec_en": [
+   "Support requests",
+   "Limited search",
+   "Request status",
+   "Internal notes",
+   "Access permissions"
+  ]
+ },
+ {
+  "id": "40",
+  "ar": "حالات الواجهة",
+  "en": "Interface states",
+  "route": "/design/states",
+  "cat": "states",
+  "sec_ar": [
+   "لا توجد بيانات",
+   "تحميل",
+   "خطأ",
+   "لا توجد نتائج",
+   "لا تملك صلاحية",
+   "تأكيد الحذف"
+  ],
+  "sec_en": [
+   "Empty",
+   "Loading",
+   "Error",
+   "No results",
+   "Access denied",
+   "Delete confirmation"
+  ]
+ }
+]
