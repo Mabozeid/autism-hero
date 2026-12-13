@@ -84,15 +84,19 @@
  },
  "aac": {
   "title": "Communication board",
-  "lead": "Tap any card to hear the word. Build a sentence from several cards, then tap \"Speak sentence\".",
+  "lead": "Tap any card to hear the word in Egyptian Arabic or English. Choose Boy or Girl so Arabic words and voice adapt automatically.",
   "speakIn": "Speech language",
+  "egyptian": "Egyptian Arabic",
+  "childGender": "Child voice",
+  "boy": "Boy",
+  "girl": "Girl",
   "strip": "Sentence",
   "stripEmpty": "Tap cards to build a sentence",
   "speakAll": "Speak sentence",
   "undo": "Remove last",
   "clear": "Clear all",
   "large": "Larger cards",
-  "soundNote": "Audio: recorded Egyptian Arabic and English voices. If a file is missing the browser's own voice is used.",
+  "soundNote": "Audio: recorded Egyptian Arabic (boy & girl voices) and English, with browser speech fallback.",
   "symbols": "Symbols are placeholder icons and can be swapped for a licensed picture-communication symbol set.",
   "category": "Category"
  },
@@ -201,8 +205,14 @@
   }
  },
  "notFound": {
-  "title": "Page not found",
-  "body": "This link is not on the site."
+  "code": "404",
+  "eyebrow": "Page not found",
+  "title": "We couldn't find that page",
+  "body": "The link may have moved or been mistyped. You can head back home or jump straight to one of the main tools below.",
+  "home": "Back to home",
+  "board": "Communication board",
+  "schedules": "Daily schedule",
+  "activities": "Activities"
  },
  "pages": {
   "01": {

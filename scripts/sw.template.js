@@ -78,8 +78,8 @@ async function page(req, url) {
   } catch (e) {
     const hit = await cache.match(url.pathname);
     if (hit) return hit;
-    const lang = url.pathname.startsWith('/en') ? 'en' : 'ar';
-    return (await cache.match('/' + lang + '/offline')) || Response.error();
+    const offlineUrl = url.pathname === '/en' || url.pathname.startsWith('/en/') ? '/en/offline' : '/offline';
+    return (await cache.match(offlineUrl)) || Response.error();
   }
 }
 

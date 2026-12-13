@@ -13,12 +13,13 @@ const NAMES = {
 export async function GET(_req: Request, { params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const l = locale === 'en' ? 'en' : 'ar';
+  const prefix = l === 'en' ? '/en' : '';
   const manifest = {
-    id: `/${l}`,
+    id: prefix || '/',
     ...NAMES[l],
     lang: l,
     dir: l === 'ar' ? 'rtl' : 'ltr',
-    start_url: `/${l}?source=pwa`,
+    start_url: `${prefix || '/'}?source=pwa`,
     scope: '/',
     display: 'standalone',
     orientation: 'any',
@@ -32,8 +33,8 @@ export async function GET(_req: Request, { params }: { params: Promise<{ locale:
       { src: '/icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }
     ],
     shortcuts: [
-      { name: l === 'ar' ? 'لوحة التواصل' : 'Communication board', url: `/${l}/app/communication` },
-      { name: l === 'ar' ? 'الجدول اليومي' : 'Daily schedule', url: `/${l}/app/schedules` }
+      { name: l === 'ar' ? 'لوحة التواصل' : 'Communication board', url: `${prefix}/app/communication` },
+      { name: l === 'ar' ? 'الجدول اليومي' : 'Daily schedule', url: `${prefix}/app/schedules` }
     ]
   };
   return new Response(JSON.stringify(manifest), { headers: { 'Content-Type': 'application/manifest+json' } });

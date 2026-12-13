@@ -22,11 +22,12 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: 'meta' });
+  const safeLocale = hasLocale(routing.locales, locale) ? locale : routing.defaultLocale;
+  const t = await getTranslations({ locale: safeLocale, namespace: 'meta' });
   return {
     title: t('title'),
     description: t('description'),
-    manifest: `/${locale}/manifest.webmanifest`,
+    manifest: `/${safeLocale}/manifest.webmanifest`,
     icons: { icon: [{ url: '/icons/favicon-48.png', sizes: '48x48', type: 'image/png' }, { url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' }], apple: '/icons/apple-touch-icon.png' },
     appleWebApp: { capable: true, title: 'Autism Hero', statusBarStyle: 'default' }
   };

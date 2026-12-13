@@ -19,7 +19,7 @@ const assets = [
 const map = JSON.parse(fs.readFileSync(path.join(root, 'src/lib/pagemap.json'), 'utf8'));
 const routes = new Set(['/', '/install', '/offline', '/app/communication', '/app/schedules/play']);
 for (const p of map) routes.add(p.route.replace(/:[A-Za-z]+/g, 'sample'));
-const pages = [...routes].flatMap((r) => ['ar', 'en'].map((l) => '/' + l + (r === '/' ? '' : r)));
+const pages = [...routes].flatMap((r) => [r, '/en' + (r === '/' ? '' : r)]);
 
 const tpl = fs.readFileSync(path.join(root, 'scripts/sw.template.js'), 'utf8');
 const out = tpl.replace('__VERSION__', buildId).replace('__ASSETS__', JSON.stringify(assets, null, 1)).replace('__PAGES__', JSON.stringify(pages, null, 1));

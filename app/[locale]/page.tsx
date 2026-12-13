@@ -11,8 +11,8 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
   setRequestLocale(locale);
   const t = useTranslations('home');
   const hasHero = fs.existsSync(path.join(process.cwd(), 'public/brand/hero.jpg'));
-  const demo = ['dog', 'cat', 'water', 'happy'].map((id) => words.find((w) => w.id === id)!);
-  const icons = ['▤', '🔊', '⌁'];
+  const demo = ['want', 'water', 'dog', 'happy'].map((id) => words.find((w) => w.id === id)!);
+  const icons = ['📅', '🗣️', '📝'];
   return (
     <>
       <section className="hero">
